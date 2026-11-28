@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import React, { useCallback, useEffect, useMemo, useState } from 'react';
 import {
   Activity, ArrowLeft, ArrowRight, BookOpen, Check, ChevronDown, CircleHelp,
   ClipboardList, Download, FileImage, GraduationCap, LayoutDashboard, LockKeyhole,
