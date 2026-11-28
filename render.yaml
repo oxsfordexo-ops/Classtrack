@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: classtrack-school-score-portal
+    runtime: node
+    plan: starter
+    buildCommand: npm install --include=dev && npm run build
+    startCommand: npm start
+    disk:
+      name: classtrack-persistent-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATA_DIR
+        value: /var/data
+      - key: INITIAL_STAFF_NAME
+        sync: false
+      - key: INITIAL_STAFF_EMAIL
+        sync: false
+      - key: INITIAL_STAFF_PASSWORD
+        sync: false
