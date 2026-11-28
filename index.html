@@ -3,12 +3,19 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#f5f7fb" />
+    <meta name="theme-color" content="#ffffff" />
     <meta name="description" content="A secure school portal for student scores, teacher reports, and evidence uploads." />
     <title>ClassTrack — School Score Portal</title>
+    <style>
+      body { margin: 0; min-height: 100vh; font-family: Arial, sans-serif; background: #fff; color: #25324a; }
+      #boot-screen { min-height: 100vh; display: grid; place-items: center; color: #69768b; font-size: 14px; }
+      .boot-card { padding: 28px 34px; border: 1px solid #edf0f5; border-radius: 14px; text-align: center; }
+      .boot-mark { display: inline-grid; place-items: center; width: 42px; height: 42px; margin-bottom: 12px; border-radius: 12px; background: #eef0ff; color: #4e5cce; font-weight: 800; }
+    </style>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root"><div id="boot-screen"><div class="boot-card"><div class="boot-mark">CT</div><div><strong>ClassTrack</strong></div><p>Loading your school portal…</p></div></div></div>
+    <noscript><p style="padding:24px;text-align:center">Please enable JavaScript to use ClassTrack.</p></noscript>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
